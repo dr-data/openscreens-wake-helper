@@ -19,6 +19,8 @@ target woke or that login is ready.
 Install Go 1.21 or newer, then on the helper machine:
 
 ```sh
+git clone https://github.com/dr-data/openscreens-wake-helper.git
+cd openscreens-wake-helper
 go build -o wake-helper .
 ./wake-helper init
 ```
@@ -30,9 +32,10 @@ TLS certificate, private key, random token and empty configuration. The printed
 SHA-256 value is the DER certificate fingerprint used by OpenScreens.
 
 On macOS, use a current Go release. If an older Go toolchain produces a binary
-that macOS refuses to launch, build with `CGO_ENABLED=1 go build
--ldflags=-linkmode=external -o wake-helper .` and apply a local ad-hoc signature
-with `codesign --force --sign - wake-helper` before running it.
+that macOS refuses to launch, build with
+`CGO_ENABLED=1 go build -ldflags=-linkmode=external -o wake-helper .` and apply
+a local ad-hoc signature with `codesign --force --sign - wake-helper` before
+running it.
 
 Edit `config.json`. Replace the example MAC address with the target network
 adapter's address and set the broadcast to the target subnet's broadcast; the

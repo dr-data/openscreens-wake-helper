@@ -1,6 +1,8 @@
 package main
 
 import (
+	"crypto/ecdsa"
+	"crypto/elliptic"
 	"crypto/rand"
 	"crypto/sha256"
 	"crypto/subtle"
@@ -23,9 +25,6 @@ import (
 	"strings"
 	"sync"
 	"time"
-
-	"crypto/ecdsa"
-	"crypto/elliptic"
 )
 
 type target struct {
