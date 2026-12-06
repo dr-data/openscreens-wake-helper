@@ -71,6 +71,13 @@ Task Scheduler), with the working directory set to the configuration directory.
 Keep the helper machine awake and reachable. The helper starts with loopback
 only and refuses to start until at least one target is configured.
 
+Editable starting points are provided in [`examples/linux`](examples/linux),
+[`examples/macos`](examples/macos), and [`examples/windows`](examples/windows).
+Review the paths and account permissions before installing them. The macOS and
+Windows examples start at user login; they do not run before login or bypass
+disk encryption. A systemd service can start at boot if its configuration and
+keys are available, subject to the machine's disk encryption and network state.
+
 ## Connect OpenScreens
 
 1. Configure Wake-on-LAN on the **target** in firmware and its network adapter;

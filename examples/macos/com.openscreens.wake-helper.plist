@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.openscreens.wake-helper</string>
+  <!-- Replace both paths with absolute paths for your helper account. -->
+  <key>ProgramArguments</key><array>
+    <string>/PATH/TO/wake-helper</string>
+    <string>--config</string><string>/PATH/TO/config.json</string>
+  </array>
+  <key>WorkingDirectory</key><string>/PATH/TO</string>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+</dict></plist>

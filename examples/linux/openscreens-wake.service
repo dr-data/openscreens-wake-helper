@@ -1,0 +1,19 @@
+[Unit]
+Description=OpenScreens Wake Helper
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+# Create this unprivileged account and directory, then adjust paths as needed.
+User=openscreens-wake
+Group=openscreens-wake
+WorkingDirectory=/var/lib/openscreens-wake
+ExecStart=/usr/local/bin/openscreens-wake --config /var/lib/openscreens-wake/config.json
+Restart=on-failure
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
