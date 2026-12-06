@@ -1,0 +1,9 @@
+{
+  "listen": "127.0.0.1:5912",
+  "certificate": "server.crt",
+  "privateKey": "server.key",
+  "tokenFile": "token.txt",
+  "targets": [
+    {"macAddress": "02:11:22:33:44:55", "broadcastAddress": "255.255.255.255"}
+  ]
+}
